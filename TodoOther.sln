@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResultLib", "ResultLib\Resu
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TodoTests", "TodoTests\TodoTests.csproj", "{9F2994B8-866A-46A7-8A6B-040EB82A4CDD}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TodoApp", "TodoApp\TodoApp.csproj", "{E3345858-E830-492D-B2CD-CAE9255B9DF5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{9F2994B8-866A-46A7-8A6B-040EB82A4CDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9F2994B8-866A-46A7-8A6B-040EB82A4CDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9F2994B8-866A-46A7-8A6B-040EB82A4CDD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E3345858-E830-492D-B2CD-CAE9255B9DF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3345858-E830-492D-B2CD-CAE9255B9DF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3345858-E830-492D-B2CD-CAE9255B9DF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3345858-E830-492D-B2CD-CAE9255B9DF5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
